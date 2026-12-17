@@ -1,0 +1,1 @@
+import{ht as e}from"./routing-DRcpCK2o.js";import{t}from"./chapter-page-BUpX0mqy.js";function n(n){return e(t,{locale:`en`,get slug(){return n.params.slug??``}})}export{n as default};
